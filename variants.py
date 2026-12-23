@@ -174,7 +174,7 @@ def main():
     parser = argparse.ArgumentParser(description='Without a mask only count the choices.')
     parser.add_argument('--mask', help='hexadecimal integer, all or alternate')
     parser.add_argument('--export', type=Path, help='create a new JSON Lines vertex file')
-    parser.add_argument('--case', type=int, choices=(60690,), default=60690)
+    parser.add_argument('--case', type=int, choices=(41160,), default=41160)
     args = parser.parse_args()
     base = ROOT
     data = json.loads((base/'triangle.json').read_text(encoding='ascii'))
@@ -183,7 +183,7 @@ def main():
     stats = count_choices(data, seeds)
     print(json.dumps(stats, indent=2))
     size = stats['bits']
-    check(size == 35797, 'Unexpected count')
+    check(size == 9820, 'Unexpected count')
     print('PASS: 2^'+str(size)+' choices')
     if args.mask is None:
         check(args.export is None, 'Choose a mask for export')

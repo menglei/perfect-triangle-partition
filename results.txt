@@ -1,27 +1,27 @@
 $ python -I -S -OO treecheck.py
 {
-  "rational_side": 3570,
+  "rational_side": 2940,
   "rational_area": 210,
-  "pieces": 60690,
-  "trapezoids": 389,
-  "parallelograms": 60301,
-  "layers": 14,
-  "boxes": 720,
-  "box_leaves": 1112,
-  "side_digits": 139,
+  "pieces": 41160,
+  "trapezoids": 311,
+  "parallelograms": 40849,
+  "layers": 10,
+  "boxes": 587,
+  "box_leaves": 1033,
+  "side_digits": 82,
   "edge_gcd": 1,
-  "scale": 1302230507854805682975914442470606914700749897104710788778350188949767134716773067295481250025632454895194731599847583758455668736000000
+  "scale": 1346754909390591220063585432114320824037316879798254569552003884817527603200000
 }
 PASS: seed, exact rational dissection, integrality and noncongruence
 
 $ python -I -S -OO verify.py
 PASS: vertices, direction, convexity, containment, area, distinct shapes, coverage
 {
-  "side": 4648962913041656288224014559620066685481677132663817515938710174550668670938879850244868062591507863975845191811455874017686737387520000000,
-  "area": 356118902073434876373292138633053830233249973988623657793742597622059275779275559258528356469244443820339082956739034322518366803834816485445569035097705446834273817473458015784361688843791055039462600638245402173426423459084772870497293177621638892323245916160000000000000,
-  "pieces": 60690,
-  "trapezoids": 389,
-  "parallelograms": 60301,
+  "side": 3959459433608338186986941170416103222669711626606868434482891421363531153408000000,
+  "area": 380887245053208509115869763843215730801164464526585972064399672317329389382350670786726563570418964283728105209817273061232867778670338314726696550400000000000,
+  "pieces": 41160,
+  "trapezoids": 311,
+  "parallelograms": 40849,
   "unmatched_events": 0,
   "edge_gcd": 1
 }
@@ -35,43 +35,43 @@ Second tile was translated by (1, 0)
 REJECTED: Unmatched oriented boundary
 PASS: five deliberate defects were detected
 
-$ python -I -S -OO tile.py 3337
-Tile 3337 of 60690
+$ python -I -S -OO tile.py 12337
+Tile 12337 of 41160
 Trapezoid
-Outer side 3570
+Outer side 2940
 Axial vertices, counterclockwise
-  (2283/2, 730)
-  (1160, 730)
-  (1153, 737)
-  (2283/2, 737)
-Cyclic side lengths 37/2, 7, 23/2, 7
+  (1002, 117889/136)
+  (1002, 840)
+  (4025/4, 840)
+  (4025/4, 117311/136)
+Cyclic side lengths 3649/136, 17/4, 3071/136, 17/4
 Normalized area 210
 
-$ python -I -S -OO tile.py 3338
-Tile 3338 of 60690
+$ python -I -S -OO tile.py 12456
+Tile 12456 of 41160
 Trapezoid
-Outer side 3570
+Outer side 2940
 Axial vertices, counterclockwise
-  (2253/2, 727)
-  (1163, 727)
-  (1160, 730)
-  (2253/2, 730)
-Cyclic side lengths 73/2, 3, 67/2, 3
+  (996, 1721/2)
+  (996, 840)
+  (1002, 840)
+  (1002, 1709/2)
+Cyclic side lengths 41/2, 6, 29/2, 6
 Normalized area 210
 
 $ python -I -S -OO variants.py --mask alternate
 {
-  "removed": 720,
-  "split": 392,
-  "strips": 32489,
-  "templates": 1098,
-  "seed_tiles": 27798,
-  "trapezoids": 389,
-  "singletons": 14,
-  "bits": 35797
+  "removed": 587,
+  "strips": 6751,
+  "templates": 1018,
+  "seed_tiles": 34083,
+  "split": 446,
+  "trapezoids": 311,
+  "singletons": 15,
+  "bits": 9820
 }
-PASS: 2^35797 choices
+PASS: 2^9820 choices
 First changed tile: 1
-New axial coordinates divided by D: (1050, 840) (13669/13, 10901/13) (13669/13, 224864/247) (1050, 17325/19)
-Tiles with changed positions: 60668
-PASS: variant covers the triangle with the same 60690 tile shapes
+New axial coordinates divided by D: (0, 30870/37) (37/2, 30870/37) (37/2, 840) (0, 840)
+Tiles with changed positions: 41149
+PASS: variant covers the triangle with the same 41160 tile shapes
